@@ -1,0 +1,36 @@
+{
+  "categories": [
+    "Account Access",
+    "Billing",
+    "Technical Issue",
+    "Refund",
+    "Delivery"
+  ],
+  "tickets": [
+    {
+      "id": "T01",
+      "message": "Your original ticket 1 message",
+      "expected_category": "Account Access"
+    },
+    {
+      "id": "T02",
+      "message": "Your original ticket 2 message",
+      "expected_category": "Billing"
+    },
+    {
+      "id": "T03",
+      "message": "Your original ticket 3 message",
+      "expected_category": "Technical Issue"
+    },
+    {
+      "id": "T04",
+      "message": "Your original ticket 4 message",
+      "expected_category": "Refund"
+    },
+    {
+      "id": "T05",
+      "message": "Your original ticket 5 message",
+      "expected_category": "Delivery"
+    }
+  ]
+}

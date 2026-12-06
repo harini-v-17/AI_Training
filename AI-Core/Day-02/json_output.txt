@@ -1,0 +1,41 @@
+
+CUSTOMER SUPPORT TICKET - JSON CLASSIFICATION
+=======================================================
+Model: openai/gpt-oss-120b
+Temperature: 0
+
+-------------------------------------------------------
+Ticket ID: T01
+Category: Technical Issue
+Reason: The ticket message is generic and does not specify billing, account access, refund, or delivery concerns, so it is classified as a Technical Issue by default.
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T02
+Category: Technical Issue
+Reason: The message is a generic placeholder without specific details, so it is classified as a technical issue.
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T03
+Category: Technical Issue
+Reason: The ticket message is a generic placeholder without specific details, so it is classified as a Technical Issue.
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T04
+Category: Technical Issue
+Reason: The ticket message is generic and lacks specific details, so it is classified under Technical Issue as a default category.
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T05
+Category: Technical Issue
+Reason: The message lacks specific details, but it appears to be a general inquiry that is best categorized as a technical issue.
+JSON Status: Valid
+
+=======================================================
+FINAL JSON VALIDATION RESULTS
+=======================================================
+Valid JSON Responses: 5/5
+JSON Accuracy: 100%

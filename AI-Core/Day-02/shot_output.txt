@@ -1,0 +1,45 @@
+
+CUSTOMER SUPPORT TICKET CLASSIFICATION
+=======================================================
+Model: openai/gpt-oss-120b
+Temperature: 0
+
+-------------------------------------------------------
+Ticket ID: T01
+Expected Category: Account Access
+Zero-Shot Prediction: Unrecognized (Incorrect)
+Few-Shot Prediction: Unrecognized (Incorrect)
+
+-------------------------------------------------------
+Ticket ID: T02
+Expected Category: Billing
+Zero-Shot Prediction: Technical Issue (Incorrect)
+Few-Shot Prediction: Unrecognized (Incorrect)
+
+-------------------------------------------------------
+Ticket ID: T03
+Expected Category: Technical Issue
+Zero-Shot Prediction: Technical Issue (Correct)
+Few-Shot Prediction: Technical Issue (Correct)
+
+-------------------------------------------------------
+Ticket ID: T04
+Expected Category: Refund
+Zero-Shot Prediction: Technical Issue (Incorrect)
+Few-Shot Prediction: Unrecognized (Incorrect)
+
+-------------------------------------------------------
+Ticket ID: T05
+Expected Category: Delivery
+Zero-Shot Prediction: Technical Issue (Incorrect)
+Few-Shot Prediction: Unrecognized (Incorrect)
+
+=======================================================
+FINAL COMPARISON
+=======================================================
+Zero-Shot Score: 1/5
+Zero-Shot Accuracy: 20%
+Few-Shot Score: 1/5
+Few-Shot Accuracy: 20%
+
+Result: Both methods achieved the same score.

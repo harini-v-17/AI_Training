@@ -1,0 +1,9 @@
+**Artificial intelligence (AI) is a way of making computers and machines think or act like people do.**
+
+- **Learning:** Just like we learn from experience, AI can look at lots of data (pictures, words, numbers, etc.) and figure out patterns. For example, it can learn what a cat looks like by seeing many cat photos.
+
+- **Decision‑making:** Once it has learned a pattern, AI can make choices or predictions. It might decide which movie you’d like to watch next, or help a self‑driving car know when to stop.
+
+- **Doing tasks:** AI can do many jobs that usually need human brainpower—recognizing speech, translating languages, playing games, spotting diseases in medical images, and more.
+
+Think of AI as a very clever assistant that gets better the more it practices, but it still follows the rules and data we give it. It doesn’t have feelings or consciousness; it’s just a set of programs that can learn, reason, and act on information.
