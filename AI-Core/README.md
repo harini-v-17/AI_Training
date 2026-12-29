@@ -191,7 +191,6 @@ Key Learnings
 - Difference between generating a tool call and executing a tool.
 
 ---
-
 Repository Structure
 
 AI-Core/
